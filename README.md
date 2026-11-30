@@ -1,4 +1,4 @@
-# Design Patterns Educational Demo
+# Design Patterns
 
 A professional implementation of the 23 classic Gang of Four (GoF) design patterns in **C# 14** with **.NET 10.0**. This project serves as a practical reference for mid to senior-level software engineers.
 
